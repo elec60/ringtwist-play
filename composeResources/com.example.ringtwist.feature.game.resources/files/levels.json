@@ -1,0 +1,499 @@
+[
+  {
+    "name": "First twist",
+    "par": 1,
+    "tip": "Drag a ring round the way you want it to turn, or tap where you want its opening to go. Slide the red ring's opening onto the yellow clip.",
+    "rings": [
+      {"c":0,"y2":0,"color":"yellow","gap":3,"hook":false},
+      {"c":1,"y2":1,"color":"red","gap":2,"hook":false}
+    ],
+    "clips": [{"owner":0,"host":1}]
+  },
+  {
+    "name": "Which way?",
+    "par": 3,
+    "tip": "Every tap counts. Pick the direction that reaches both clips in the fewest turns.",
+    "rings": [
+      {"c":0,"y2":0,"color":"yellow","gap":3,"hook":false},
+      {"c":1,"y2":1,"color":"blue","gap":0,"hook":false},
+      {"c":2,"y2":0,"color":"magenta","gap":5,"hook":false}
+    ],
+    "clips": [{"owner":0,"host":1}, {"owner":2,"host":1}]
+  },
+  {
+    "name": "Locked",
+    "par": 4,
+    "tip": "A ring with a lock can't turn while its own clips still hold another ring. Start at the bottom.",
+    "rings": [
+      {"c":1,"y2":0,"color":"purple","gap":4,"hook":false},
+      {"c":1,"y2":2,"color":"teal","gap":0,"hook":false},
+      {"c":1,"y2":4,"color":"orange","gap":2,"hook":false}
+    ],
+    "clips": [{"owner":0,"host":1}, {"owner":1,"host":2}]
+  },
+  {
+    "name": "On the hook",
+    "par": 5,
+    "tip": "Grey hooks hold rings to the board. Turn the opening up to the hook to slide off it.",
+    "rings": [
+      {"c":1,"y2":0,"color":"yellow","gap":1,"hook":true},
+      {"c":0,"y2":1,"color":"red","gap":1,"hook":false},
+      {"c":2,"y2":1,"color":"green","gap":0,"hook":false}
+    ],
+    "clips": [{"owner":0,"host":1}, {"owner":2,"host":0}]
+  },
+  {
+    "name": "Crossroads",
+    "par": 10,
+    "tip": null,
+    "rings": [
+      {"c":0,"y2":1,"color":"yellow","gap":2,"hook":true},
+      {"c":1,"y2":0,"color":"red","gap":1,"hook":false},
+      {"c":2,"y2":1,"color":"green","gap":0,"hook":true},
+      {"c":1,"y2":2,"color":"lime","gap":4,"hook":false}
+    ],
+    "clips": [{"owner":0,"host":1}, {"owner":2,"host":1}, {"owner":0,"host":3}, {"owner":2,"host":3}]
+  },
+  {
+    "name": "Long way round",
+    "par": 12,
+    "tip": "Sometimes going all the way around beats turning back.",
+    "rings": [
+      {"c":1,"y2":2,"color":"lime","gap":3,"hook":false},
+      {"c":2,"y2":1,"color":"magenta","gap":1,"hook":true},
+      {"c":2,"y2":3,"color":"blue","gap":0,"hook":false},
+      {"c":1,"y2":4,"color":"orange","gap":2,"hook":false},
+      {"c":0,"y2":3,"color":"red","gap":2,"hook":false}
+    ],
+    "clips": [{"owner":1,"host":0}, {"owner":0,"host":2}, {"owner":3,"host":0}, {"owner":3,"host":4}]
+  },
+  {
+    "name": "Chain reaction",
+    "par": 15,
+    "tip": null,
+    "rings": [
+      {"c":1,"y2":0,"color":"yellow","gap":1,"hook":true},
+      {"c":0,"y2":1,"color":"red","gap":3,"hook":false},
+      {"c":2,"y2":1,"color":"blue","gap":5,"hook":false},
+      {"c":1,"y2":2,"color":"lime","gap":1,"hook":false},
+      {"c":0,"y2":3,"color":"orange","gap":3,"hook":false},
+      {"c":2,"y2":3,"color":"purple","gap":5,"hook":false}
+    ],
+    "clips": [{"owner":0,"host":1}, {"owner":0,"host":2}, {"owner":1,"host":3}, {"owner":2,"host":3}, {"owner":3,"host":4}, {"owner":3,"host":5}]
+  },
+  {
+    "name": "The ad",
+    "par": 20,
+    "tip": "The layout from the ad. Two hooks, nine rings.",
+    "rings": [
+      {"c":0,"y2":1,"color":"yellow","gap":2,"hook":true},
+      {"c":1,"y2":0,"color":"red","gap":3,"hook":false},
+      {"c":2,"y2":1,"color":"green","gap":0,"hook":true},
+      {"c":1,"y2":2,"color":"lime","gap":1,"hook":false},
+      {"c":0,"y2":3,"color":"blue","gap":3,"hook":false},
+      {"c":2,"y2":3,"color":"magenta","gap":5,"hook":false},
+      {"c":0,"y2":5,"color":"red","gap":2,"hook":false},
+      {"c":1,"y2":4,"color":"orange","gap":1,"hook":false},
+      {"c":2,"y2":5,"color":"yellow","gap":0,"hook":false}
+    ],
+    "clips": [{"owner":0,"host":1}, {"owner":2,"host":1}, {"owner":0,"host":3}, {"owner":2,"host":3}, {"owner":4,"host":3}, {"owner":5,"host":3}, {"owner":4,"host":7}, {"owner":5,"host":7}, {"owner":4,"host":6}, {"owner":5,"host":8}]
+  },
+  {
+    "name": "One way only",
+    "par": 5,
+    "tip": "Arrows on a ring mean it only turns that way. Sometimes the long way round is the only way.",
+    "rings": [
+      {"c":0,"y2":0,"color":"red","gap":3,"hook":false},
+      {"c":1,"y2":1,"color":"yellow","gap":4,"hook":false,"oneWay":1},
+      {"c":2,"y2":0,"color":"blue","gap":0,"hook":false}
+    ],
+    "clips": [{"owner":0,"host":1}, {"owner":2,"host":1}]
+  },
+  {
+    "name": "Lock and key",
+    "par": 4,
+    "tip": "A padlocked ring can't move while the ring with the matching key is on the board. Free the key first.",
+    "rings": [
+      {"c":0,"y2":0,"color":"red","gap":3,"hook":false},
+      {"c":1,"y2":1,"color":"yellow","gap":1,"hook":false},
+      {"c":2,"y2":0,"color":"blue","gap":2,"hook":false,"padlock":0},
+      {"c":3,"y2":1,"color":"green","gap":1,"hook":false}
+    ],
+    "clips": [{"owner":0,"host":1}, {"owner":3,"host":2}]
+  },
+  {
+    "name": "Bottleneck",
+    "par": 27,
+    "tip": "Bigger boards from here on. A ring with clips on both sides can be cheaper the long way round, so count before you turn.",
+    "rings": [
+      {"c":0,"y2":0,"color":"blue","gap":5,"hook":true},
+      {"c":1,"y2":1,"color":"lime","gap":4,"hook":false},
+      {"c":0,"y2":2,"color":"green","gap":2,"hook":false},
+      {"c":2,"y2":2,"color":"pink","gap":1,"hook":false},
+      {"c":1,"y2":3,"color":"magenta","gap":1,"hook":false},
+      {"c":0,"y2":4,"color":"blue","gap":1,"hook":false},
+      {"c":2,"y2":4,"color":"yellow","gap":5,"hook":false},
+      {"c":1,"y2":5,"color":"orange","gap":4,"hook":false},
+      {"c":2,"y2":6,"color":"purple","gap":1,"hook":false}
+    ],
+    "clips": [{"owner":4,"host":6}, {"owner":4,"host":2}, {"owner":3,"host":4}, {"owner":6,"host":7}, {"owner":2,"host":0}, {"owner":8,"host":6}, {"owner":1,"host":0}, {"owner":8,"host":7}, {"owner":5,"host":7}, {"owner":1,"host":2}, {"owner":4,"host":5}, {"owner":4,"host":1}, {"owner":3,"host":1}, {"owner":2,"host":5}]
+  },
+  {
+    "name": "Twin hooks",
+    "par": 27,
+    "tip": null,
+    "rings": [
+      {"c":0,"y2":0,"color":"magenta","gap":4,"hook":false},
+      {"c":2,"y2":0,"color":"red","gap":0,"hook":true},
+      {"c":1,"y2":1,"color":"blue","gap":2,"hook":true},
+      {"c":0,"y2":2,"color":"yellow","gap":2,"hook":false},
+      {"c":2,"y2":2,"color":"magenta","gap":2,"hook":false},
+      {"c":1,"y2":3,"color":"teal","gap":5,"hook":false},
+      {"c":0,"y2":4,"color":"green","gap":2,"hook":false},
+      {"c":2,"y2":4,"color":"pink","gap":5,"hook":false},
+      {"c":1,"y2":5,"color":"blue","gap":2,"hook":false}
+    ],
+    "clips": [{"owner":8,"host":6}, {"owner":5,"host":7}, {"owner":8,"host":7}, {"owner":5,"host":2}, {"owner":3,"host":6}, {"owner":5,"host":3}, {"owner":2,"host":1}, {"owner":2,"host":4}, {"owner":0,"host":2}, {"owner":1,"host":4}, {"owner":5,"host":8}, {"owner":0,"host":3}, {"owner":7,"host":4}]
+  },
+  {
+    "name": "Three hooks",
+    "par": 30,
+    "tip": null,
+    "rings": [
+      {"c":1,"y2":0,"color":"purple","gap":2,"hook":true},
+      {"c":2,"y2":1,"color":"magenta","gap":2,"hook":true},
+      {"c":1,"y2":2,"color":"orange","gap":3,"hook":false},
+      {"c":2,"y2":3,"color":"red","gap":5,"hook":false},
+      {"c":1,"y2":4,"color":"purple","gap":1,"hook":false},
+      {"c":0,"y2":5,"color":"teal","gap":3,"hook":true},
+      {"c":2,"y2":5,"color":"pink","gap":5,"hook":false},
+      {"c":1,"y2":6,"color":"red","gap":4,"hook":false},
+      {"c":0,"y2":7,"color":"purple","gap":0,"hook":false},
+      {"c":2,"y2":7,"color":"orange","gap":1,"hook":false}
+    ],
+    "clips": [{"owner":3,"host":1}, {"owner":2,"host":3}, {"owner":5,"host":8}, {"owner":6,"host":9}, {"owner":6,"host":4}, {"owner":6,"host":7}, {"owner":4,"host":5}, {"owner":5,"host":7}, {"owner":4,"host":3}, {"owner":9,"host":7}, {"owner":7,"host":8}, {"owner":2,"host":0}, {"owner":2,"host":4}, {"owner":6,"host":3}, {"owner":0,"host":1}]
+  },
+  {
+    "name": "Stacked",
+    "par": 31,
+    "tip": null,
+    "rings": [
+      {"c":0,"y2":0,"color":"pink","gap":2,"hook":true},
+      {"c":1,"y2":1,"color":"blue","gap":1,"hook":false},
+      {"c":0,"y2":2,"color":"magenta","gap":2,"hook":false},
+      {"c":2,"y2":2,"color":"yellow","gap":5,"hook":false},
+      {"c":1,"y2":3,"color":"pink","gap":4,"hook":false},
+      {"c":0,"y2":4,"color":"yellow","gap":2,"hook":false},
+      {"c":2,"y2":4,"color":"magenta","gap":0,"hook":false},
+      {"c":1,"y2":5,"color":"red","gap":3,"hook":false},
+      {"c":0,"y2":6,"color":"purple","gap":1,"hook":false},
+      {"c":2,"y2":6,"color":"purple","gap":0,"hook":false}
+    ],
+    "clips": [{"owner":0,"host":2}, {"owner":3,"host":4}, {"owner":3,"host":6}, {"owner":2,"host":5}, {"owner":3,"host":1}, {"owner":2,"host":1}, {"owner":7,"host":9}, {"owner":4,"host":7}, {"owner":4,"host":6}, {"owner":6,"host":7}, {"owner":5,"host":8}, {"owner":4,"host":5}, {"owner":8,"host":7}, {"owner":2,"host":4}, {"owner":0,"host":1}, {"owner":6,"host":9}]
+  },
+  {
+    "name": "In gear",
+    "par": 2,
+    "tip": "Rings joined by a cog turn together, in opposite directions. One turn moves both, unless an opening faces the cog.",
+    "rings": [
+      {"c":0,"y2":0,"color":"red","gap":2,"hook":false},
+      {"c":1,"y2":1,"color":"yellow","gap":1,"hook":false},
+      {"c":2,"y2":2,"color":"blue","gap":1,"hook":false},
+      {"c":3,"y2":1,"color":"green","gap":5,"hook":false}
+    ],
+    "clips": [{"owner":0,"host":1}, {"owner":3,"host":2}],
+    "gears": [{"a":1,"b":2}]
+  },
+  {
+    "name": "Wingspan",
+    "par": 29,
+    "tip": null,
+    "rings": [
+      {"c":0,"y2":0,"color":"red","gap":4,"hook":false},
+      {"c":2,"y2":0,"color":"purple","gap":4,"hook":false},
+      {"c":4,"y2":0,"color":"pink","gap":5,"hook":true},
+      {"c":1,"y2":1,"color":"green","gap":1,"hook":true},
+      {"c":3,"y2":1,"color":"magenta","gap":4,"hook":false},
+      {"c":0,"y2":2,"color":"pink","gap":1,"hook":false},
+      {"c":2,"y2":2,"color":"red","gap":1,"hook":false},
+      {"c":4,"y2":2,"color":"lime","gap":0,"hook":false},
+      {"c":1,"y2":3,"color":"lime","gap":4,"hook":false},
+      {"c":3,"y2":3,"color":"purple","gap":0,"hook":false},
+      {"c":2,"y2":4,"color":"orange","gap":4,"hook":false}
+    ],
+    "clips": [{"owner":3,"host":5}, {"owner":2,"host":4}, {"owner":7,"host":2}, {"owner":3,"host":6}, {"owner":3,"host":1}, {"owner":5,"host":8}, {"owner":10,"host":8}, {"owner":4,"host":9}, {"owner":1,"host":4}, {"owner":4,"host":6}, {"owner":7,"host":4}, {"owner":0,"host":5}, {"owner":0,"host":3}, {"owner":6,"host":8}, {"owner":10,"host":9}]
+  },
+  {
+    "name": "Crown",
+    "par": 35,
+    "tip": null,
+    "rings": [
+      {"c":2,"y2":0,"color":"orange","gap":2,"hook":false},
+      {"c":1,"y2":1,"color":"pink","gap":5,"hook":true},
+      {"c":3,"y2":1,"color":"lime","gap":0,"hook":true},
+      {"c":2,"y2":2,"color":"blue","gap":1,"hook":false},
+      {"c":1,"y2":3,"color":"red","gap":3,"hook":false},
+      {"c":3,"y2":3,"color":"pink","gap":5,"hook":false},
+      {"c":0,"y2":4,"color":"yellow","gap":2,"hook":false},
+      {"c":2,"y2":4,"color":"lime","gap":4,"hook":false},
+      {"c":4,"y2":4,"color":"magenta","gap":0,"hook":true},
+      {"c":1,"y2":5,"color":"orange","gap":1,"hook":false},
+      {"c":3,"y2":5,"color":"blue","gap":1,"hook":false}
+    ],
+    "clips": [{"owner":3,"host":4}, {"owner":0,"host":3}, {"owner":4,"host":7}, {"owner":5,"host":10}, {"owner":10,"host":7}, {"owner":2,"host":3}, {"owner":3,"host":5}, {"owner":6,"host":9}, {"owner":4,"host":1}, {"owner":4,"host":6}, {"owner":8,"host":10}, {"owner":5,"host":7}, {"owner":3,"host":1}, {"owner":7,"host":9}, {"owner":4,"host":9}, {"owner":5,"host":8}, {"owner":2,"host":5}]
+  },
+  {
+    "name": "Snowflake",
+    "par": 42,
+    "tip": null,
+    "rings": [
+      {"c":2,"y2":0,"color":"yellow","gap":3,"hook":false},
+      {"c":1,"y2":1,"color":"magenta","gap":3,"hook":true},
+      {"c":3,"y2":1,"color":"pink","gap":4,"hook":false},
+      {"c":0,"y2":2,"color":"yellow","gap":2,"hook":false},
+      {"c":2,"y2":2,"color":"purple","gap":0,"hook":false},
+      {"c":4,"y2":2,"color":"yellow","gap":0,"hook":false},
+      {"c":1,"y2":3,"color":"green","gap":2,"hook":false},
+      {"c":3,"y2":3,"color":"red","gap":3,"hook":false},
+      {"c":2,"y2":4,"color":"blue","gap":1,"hook":false},
+      {"c":1,"y2":5,"color":"purple","gap":2,"hook":false},
+      {"c":3,"y2":5,"color":"teal","gap":0,"hook":false},
+      {"c":2,"y2":6,"color":"orange","gap":0,"hook":false}
+    ],
+    "clips": [{"owner":7,"host":10}, {"owner":9,"host":11}, {"owner":8,"host":4}, {"owner":6,"host":9}, {"owner":6,"host":8}, {"owner":8,"host":10}, {"owner":11,"host":10}, {"owner":5,"host":7}, {"owner":4,"host":0}, {"owner":2,"host":4}, {"owner":2,"host":7}, {"owner":8,"host":9}, {"owner":2,"host":5}, {"owner":4,"host":1}, {"owner":2,"host":0}, {"owner":8,"host":7}, {"owner":6,"host":4}, {"owner":0,"host":1}, {"owner":6,"host":3}, {"owner":1,"host":3}]
+  },
+  {
+    "name": "Beehive",
+    "par": 38,
+    "tip": null,
+    "rings": [
+      {"c":2,"y2":0,"color":"lime","gap":4,"hook":false},
+      {"c":1,"y2":1,"color":"magenta","gap":2,"hook":true},
+      {"c":3,"y2":1,"color":"orange","gap":5,"hook":false},
+      {"c":2,"y2":2,"color":"green","gap":1,"hook":false},
+      {"c":1,"y2":3,"color":"orange","gap":3,"hook":false},
+      {"c":3,"y2":3,"color":"purple","gap":5,"hook":false},
+      {"c":0,"y2":4,"color":"pink","gap":2,"hook":true},
+      {"c":2,"y2":4,"color":"pink","gap":4,"hook":false},
+      {"c":4,"y2":4,"color":"red","gap":1,"hook":false},
+      {"c":1,"y2":5,"color":"lime","gap":1,"hook":false},
+      {"c":3,"y2":5,"color":"green","gap":0,"hook":false},
+      {"c":2,"y2":6,"color":"orange","gap":1,"hook":false}
+    ],
+    "clips": [{"owner":4,"host":7}, {"owner":1,"host":0}, {"owner":6,"host":9}, {"owner":7,"host":11}, {"owner":3,"host":0}, {"owner":5,"host":7}, {"owner":1,"host":4}, {"owner":8,"host":10}, {"owner":3,"host":5}, {"owner":4,"host":9}, {"owner":3,"host":1}, {"owner":2,"host":0}, {"owner":8,"host":5}, {"owner":3,"host":4}, {"owner":3,"host":2}, {"owner":9,"host":11}, {"owner":5,"host":2}, {"owner":6,"host":4}, {"owner":10,"host":11}, {"owner":5,"host":10}, {"owner":10,"host":7}]
+  },
+  {
+    "name": "Heavy drop",
+    "par": 1,
+    "tip": "A ring with a weight knocks the two rings it lands on round one step each, for free. Drop it where that helps.",
+    "rings": [
+      {"c":1,"y2":1,"color":"orange","gap":3,"hook":true,"heavy":true},
+      {"c":0,"y2":2,"color":"blue","gap":5,"hook":false},
+      {"c":2,"y2":2,"color":"green","gap":3,"hook":false},
+      {"c":1,"y2":3,"color":"red","gap":0,"hook":false}
+    ],
+    "clips": [{"owner":3,"host":1}, {"owner":3,"host":2}]
+  },
+  {
+    "name": "Staircase",
+    "par": 45,
+    "tip": null,
+    "rings": [
+      {"c":2,"y2":0,"color":"lime","gap":3,"hook":false},
+      {"c":3,"y2":1,"color":"pink","gap":1,"hook":false},
+      {"c":2,"y2":2,"color":"magenta","gap":3,"hook":false},
+      {"c":4,"y2":2,"color":"green","gap":0,"hook":true},
+      {"c":1,"y2":3,"color":"red","gap":2,"hook":true},
+      {"c":3,"y2":3,"color":"teal","gap":4,"hook":false},
+      {"c":2,"y2":4,"color":"yellow","gap":1,"hook":false},
+      {"c":4,"y2":4,"color":"purple","gap":5,"hook":false},
+      {"c":1,"y2":5,"color":"orange","gap":3,"hook":false},
+      {"c":3,"y2":5,"color":"lime","gap":1,"hook":false},
+      {"c":0,"y2":6,"color":"yellow","gap":1,"hook":true},
+      {"c":4,"y2":6,"color":"orange","gap":0,"hook":false},
+      {"c":1,"y2":7,"color":"blue","gap":0,"hook":false}
+    ],
+    "clips": [{"owner":0,"host":2}, {"owner":1,"host":2}, {"owner":1,"host":3}, {"owner":4,"host":8}, {"owner":4,"host":6}, {"owner":9,"host":11}, {"owner":6,"host":5}, {"owner":3,"host":5}, {"owner":7,"host":11}, {"owner":5,"host":9}, {"owner":6,"host":8}, {"owner":4,"host":2}, {"owner":0,"host":1}, {"owner":2,"host":5}, {"owner":8,"host":12}, {"owner":9,"host":7}, {"owner":5,"host":7}, {"owner":10,"host":8}, {"owner":6,"host":9}, {"owner":10,"host":12}, {"owner":2,"host":6}, {"owner":3,"host":7}]
+  },
+  {
+    "name": "Lattice",
+    "par": 43,
+    "tip": null,
+    "rings": [
+      {"c":1,"y2":0,"color":"lime","gap":5,"hook":false},
+      {"c":3,"y2":0,"color":"teal","gap":0,"hook":true},
+      {"c":0,"y2":1,"color":"blue","gap":4,"hook":false},
+      {"c":2,"y2":1,"color":"yellow","gap":1,"hook":false},
+      {"c":1,"y2":2,"color":"orange","gap":1,"hook":false},
+      {"c":3,"y2":2,"color":"magenta","gap":0,"hook":false},
+      {"c":0,"y2":3,"color":"green","gap":2,"hook":false},
+      {"c":2,"y2":3,"color":"pink","gap":4,"hook":false},
+      {"c":1,"y2":4,"color":"teal","gap":4,"hook":false},
+      {"c":3,"y2":4,"color":"yellow","gap":1,"hook":false},
+      {"c":0,"y2":5,"color":"red","gap":2,"hook":false},
+      {"c":2,"y2":5,"color":"blue","gap":1,"hook":false},
+      {"c":1,"y2":6,"color":"yellow","gap":1,"hook":false}
+    ],
+    "clips": [{"owner":2,"host":0}, {"owner":5,"host":9}, {"owner":1,"host":3}, {"owner":11,"host":12}, {"owner":9,"host":11}, {"owner":11,"host":8}, {"owner":2,"host":6}, {"owner":1,"host":5}, {"owner":5,"host":7}, {"owner":8,"host":12}, {"owner":4,"host":6}, {"owner":7,"host":11}, {"owner":9,"host":7}, {"owner":4,"host":7}, {"owner":7,"host":8}, {"owner":6,"host":10}, {"owner":0,"host":3}, {"owner":0,"host":4}, {"owner":12,"host":10}, {"owner":6,"host":8}]
+  },
+  {
+    "name": "Knot",
+    "par": 45,
+    "tip": null,
+    "rings": [
+      {"c":2,"y2":0,"color":"blue","gap":5,"hook":true},
+      {"c":1,"y2":1,"color":"lime","gap":3,"hook":false},
+      {"c":3,"y2":1,"color":"yellow","gap":2,"hook":true},
+      {"c":0,"y2":2,"color":"magenta","gap":2,"hook":false},
+      {"c":2,"y2":2,"color":"red","gap":5,"hook":false},
+      {"c":4,"y2":2,"color":"purple","gap":0,"hook":false},
+      {"c":1,"y2":3,"color":"blue","gap":2,"hook":false},
+      {"c":3,"y2":3,"color":"pink","gap":5,"hook":false},
+      {"c":0,"y2":4,"color":"green","gap":2,"hook":false},
+      {"c":2,"y2":4,"color":"yellow","gap":3,"hook":false},
+      {"c":4,"y2":4,"color":"red","gap":0,"hook":false},
+      {"c":1,"y2":5,"color":"pink","gap":1,"hook":false},
+      {"c":3,"y2":5,"color":"lime","gap":0,"hook":false},
+      {"c":2,"y2":6,"color":"red","gap":1,"hook":false}
+    ],
+    "clips": [{"owner":5,"host":10}, {"owner":13,"host":12}, {"owner":11,"host":8}, {"owner":3,"host":8}, {"owner":6,"host":11}, {"owner":2,"host":7}, {"owner":7,"host":12}, {"owner":0,"host":1}, {"owner":4,"host":7}, {"owner":4,"host":0}, {"owner":7,"host":10}, {"owner":4,"host":1}, {"owner":6,"host":3}, {"owner":4,"host":9}, {"owner":1,"host":6}, {"owner":2,"host":5}, {"owner":9,"host":13}, {"owner":2,"host":0}, {"owner":7,"host":9}, {"owner":4,"host":6}, {"owner":1,"host":3}, {"owner":10,"host":12}, {"owner":11,"host":9}, {"owner":9,"host":12}]
+  },
+  {
+    "name": "Chandelier",
+    "par": 52,
+    "tip": null,
+    "rings": [
+      {"c":2,"y2":0,"color":"yellow","gap":1,"hook":true},
+      {"c":1,"y2":1,"color":"teal","gap":3,"hook":true},
+      {"c":3,"y2":1,"color":"teal","gap":5,"hook":false},
+      {"c":0,"y2":2,"color":"orange","gap":2,"hook":false},
+      {"c":2,"y2":2,"color":"green","gap":4,"hook":false},
+      {"c":4,"y2":2,"color":"magenta","gap":2,"hook":true},
+      {"c":1,"y2":3,"color":"pink","gap":1,"hook":false},
+      {"c":3,"y2":3,"color":"red","gap":5,"hook":false},
+      {"c":0,"y2":4,"color":"lime","gap":2,"hook":false},
+      {"c":2,"y2":4,"color":"teal","gap":3,"hook":false},
+      {"c":4,"y2":4,"color":"blue","gap":0,"hook":false},
+      {"c":1,"y2":5,"color":"magenta","gap":4,"hook":false},
+      {"c":3,"y2":5,"color":"lime","gap":0,"hook":false},
+      {"c":2,"y2":6,"color":"green","gap":2,"hook":false}
+    ],
+    "clips": [{"owner":7,"host":10}, {"owner":6,"host":8}, {"owner":1,"host":3}, {"owner":6,"host":4}, {"owner":3,"host":8}, {"owner":12,"host":10}, {"owner":2,"host":7}, {"owner":8,"host":11}, {"owner":2,"host":5}, {"owner":12,"host":7}, {"owner":1,"host":6}, {"owner":10,"host":5}, {"owner":4,"host":9}, {"owner":13,"host":11}, {"owner":0,"host":2}, {"owner":12,"host":13}, {"owner":4,"host":7}, {"owner":2,"host":4}, {"owner":1,"host":4}, {"owner":7,"host":9}, {"owner":13,"host":9}, {"owner":6,"host":3}, {"owner":12,"host":9}, {"owner":9,"host":11}, {"owner":0,"host":1}]
+  },
+  {
+    "name": "First light",
+    "par": 6,
+    "tip": "A lamp shines out of its opening up to the first ring in its way. Frost holds a ring still until that light reaches it. Let the lamp fall too soon and the frost stays for good.",
+    "rings": [
+      {"c":0,"y2":4,"color":"yellow","gap":2,"hook":true,"lamp":true},
+      {"c":1,"y2":3,"color":"teal","gap":3,"hook":true},
+      {"c":2,"y2":2,"color":"blue","gap":5,"hook":true,"frost":true}
+    ],
+    "clips": []
+  },
+  {
+    "name": "Pine tree",
+    "par": 47,
+    "tip": null,
+    "rings": [
+      {"c":2,"y2":0,"color":"magenta","gap":0,"hook":true},
+      {"c":1,"y2":1,"color":"green","gap":3,"hook":false},
+      {"c":2,"y2":2,"color":"teal","gap":1,"hook":false},
+      {"c":1,"y2":3,"color":"pink","gap":4,"hook":false},
+      {"c":3,"y2":3,"color":"lime","gap":0,"hook":false},
+      {"c":0,"y2":4,"color":"purple","gap":3,"hook":false},
+      {"c":2,"y2":4,"color":"green","gap":4,"hook":false},
+      {"c":1,"y2":5,"color":"teal","gap":4,"hook":false},
+      {"c":3,"y2":5,"color":"red","gap":0,"hook":false},
+      {"c":2,"y2":6,"color":"purple","gap":2,"hook":false},
+      {"c":4,"y2":6,"color":"teal","gap":5,"hook":false},
+      {"c":1,"y2":7,"color":"orange","gap":1,"hook":false},
+      {"c":3,"y2":7,"color":"yellow","gap":1,"hook":false},
+      {"c":2,"y2":8,"color":"pink","gap":1,"hook":false},
+      {"c":4,"y2":8,"color":"lime","gap":0,"hook":false}
+    ],
+    "clips": [{"owner":8,"host":12}, {"owner":3,"host":6}, {"owner":14,"host":10}, {"owner":9,"host":13}, {"owner":12,"host":10}, {"owner":11,"host":13}, {"owner":1,"host":0}, {"owner":5,"host":7}, {"owner":8,"host":9}, {"owner":1,"host":2}, {"owner":5,"host":3}, {"owner":9,"host":7}, {"owner":2,"host":3}, {"owner":0,"host":2}, {"owner":7,"host":11}, {"owner":4,"host":6}, {"owner":12,"host":14}, {"owner":8,"host":6}, {"owner":4,"host":8}, {"owner":6,"host":7}, {"owner":12,"host":13}, {"owner":6,"host":9}, {"owner":2,"host":4}, {"owner":9,"host":12}]
+  },
+  {
+    "name": "Bridge",
+    "par": 46,
+    "tip": null,
+    "rings": [
+      {"c":0,"y2":0,"color":"red","gap":2,"hook":false},
+      {"c":2,"y2":0,"color":"blue","gap":1,"hook":true},
+      {"c":4,"y2":0,"color":"magenta","gap":5,"hook":true},
+      {"c":1,"y2":1,"color":"green","gap":1,"hook":false},
+      {"c":3,"y2":1,"color":"lime","gap":4,"hook":false},
+      {"c":0,"y2":2,"color":"purple","gap":2,"hook":false},
+      {"c":2,"y2":2,"color":"pink","gap":2,"hook":false},
+      {"c":4,"y2":2,"color":"blue","gap":5,"hook":false},
+      {"c":1,"y2":3,"color":"yellow","gap":0,"hook":false},
+      {"c":3,"y2":3,"color":"green","gap":1,"hook":false},
+      {"c":0,"y2":4,"color":"magenta","gap":2,"hook":false},
+      {"c":2,"y2":4,"color":"purple","gap":3,"hook":false},
+      {"c":4,"y2":4,"color":"yellow","gap":1,"hook":false},
+      {"c":1,"y2":5,"color":"green","gap":1,"hook":false},
+      {"c":3,"y2":5,"color":"magenta","gap":4,"hook":false}
+    ],
+    "clips": [{"owner":7,"host":2}, {"owner":3,"host":5}, {"owner":1,"host":4}, {"owner":6,"host":11}, {"owner":5,"host":8}, {"owner":13,"host":11}, {"owner":7,"host":4}, {"owner":8,"host":10}, {"owner":11,"host":14}, {"owner":2,"host":4}, {"owner":13,"host":10}, {"owner":12,"host":14}, {"owner":0,"host":3}, {"owner":1,"host":3}, {"owner":7,"host":12}, {"owner":7,"host":9}, {"owner":8,"host":13}, {"owner":9,"host":11}, {"owner":6,"host":9}, {"owner":4,"host":6}]
+  },
+  {
+    "name": "Gridlock",
+    "par": 59,
+    "tip": null,
+    "rings": [
+      {"c":0,"y2":0,"color":"orange","gap":5,"hook":true},
+      {"c":2,"y2":0,"color":"teal","gap":5,"hook":false},
+      {"c":4,"y2":0,"color":"yellow","gap":0,"hook":true},
+      {"c":1,"y2":1,"color":"purple","gap":3,"hook":true},
+      {"c":3,"y2":1,"color":"green","gap":4,"hook":false},
+      {"c":0,"y2":2,"color":"teal","gap":2,"hook":false},
+      {"c":2,"y2":2,"color":"orange","gap":1,"hook":false},
+      {"c":4,"y2":2,"color":"teal","gap":0,"hook":false},
+      {"c":1,"y2":3,"color":"magenta","gap":3,"hook":false},
+      {"c":3,"y2":3,"color":"blue","gap":0,"hook":false},
+      {"c":0,"y2":4,"color":"pink","gap":1,"hook":false},
+      {"c":2,"y2":4,"color":"lime","gap":4,"hook":false},
+      {"c":4,"y2":4,"color":"purple","gap":1,"hook":false},
+      {"c":1,"y2":5,"color":"teal","gap":2,"hook":false},
+      {"c":3,"y2":5,"color":"green","gap":1,"hook":false},
+      {"c":2,"y2":6,"color":"red","gap":2,"hook":false}
+    ],
+    "clips": [{"owner":1,"host":4}, {"owner":13,"host":15}, {"owner":9,"host":14}, {"owner":11,"host":15}, {"owner":5,"host":0}, {"owner":1,"host":3}, {"owner":2,"host":7}, {"owner":9,"host":11}, {"owner":8,"host":13}, {"owner":12,"host":14}, {"owner":4,"host":7}, {"owner":3,"host":8}, {"owner":11,"host":14}, {"owner":6,"host":9}, {"owner":6,"host":8}, {"owner":5,"host":3}, {"owner":2,"host":4}, {"owner":13,"host":11}, {"owner":8,"host":11}, {"owner":9,"host":7}, {"owner":4,"host":6}, {"owner":4,"host":9}, {"owner":1,"host":6}, {"owner":3,"host":6}, {"owner":10,"host":13}, {"owner":5,"host":10}, {"owner":14,"host":15}, {"owner":7,"host":12}, {"owner":10,"host":8}]
+  },
+  {
+    "name": "Turnabout",
+    "par": 3,
+    "tip": "When the ring with the two arrows falls, every one-way ring swaps the way it turns. Turn each one while its way is the short way round.",
+    "rings": [
+      {"c":0,"y2":0,"color":"purple","gap":5,"hook":true,"reverser":true},
+      {"c":2,"y2":0,"color":"yellow","gap":5,"hook":true,"oneWay":1},
+      {"c":4,"y2":0,"color":"green","gap":3,"hook":true,"oneWay":1}
+    ],
+    "clips": []
+  },
+  {
+    "name": "The tangle",
+    "par": 58,
+    "tip": null,
+    "rings": [
+      {"c":1,"y2":0,"color":"orange","gap":3,"hook":true},
+      {"c":3,"y2":0,"color":"blue","gap":1,"hook":true},
+      {"c":0,"y2":1,"color":"blue","gap":0,"hook":true},
+      {"c":2,"y2":1,"color":"pink","gap":4,"hook":false},
+      {"c":4,"y2":1,"color":"red","gap":0,"hook":false},
+      {"c":1,"y2":2,"color":"yellow","gap":3,"hook":false},
+      {"c":3,"y2":2,"color":"yellow","gap":4,"hook":false},
+      {"c":0,"y2":3,"color":"purple","gap":1,"hook":false},
+      {"c":2,"y2":3,"color":"orange","gap":5,"hook":false},
+      {"c":4,"y2":3,"color":"magenta","gap":0,"hook":false},
+      {"c":1,"y2":4,"color":"green","gap":2,"hook":false},
+      {"c":3,"y2":4,"color":"purple","gap":0,"hook":false},
+      {"c":2,"y2":5,"color":"red","gap":0,"hook":false},
+      {"c":1,"y2":6,"color":"lime","gap":2,"hook":false},
+      {"c":3,"y2":6,"color":"teal","gap":1,"hook":false},
+      {"c":2,"y2":7,"color":"green","gap":1,"hook":false}
+    ],
+    "clips": [{"owner":0,"host":5}, {"owner":6,"host":11}, {"owner":1,"host":4}, {"owner":1,"host":3}, {"owner":11,"host":14}, {"owner":3,"host":6}, {"owner":7,"host":5}, {"owner":12,"host":15}, {"owner":3,"host":8}, {"owner":5,"host":10}, {"owner":11,"host":8}, {"owner":12,"host":8}, {"owner":0,"host":3}, {"owner":14,"host":15}, {"owner":4,"host":9}, {"owner":11,"host":9}, {"owner":2,"host":0}, {"owner":12,"host":13}, {"owner":4,"host":6}, {"owner":7,"host":10}, {"owner":3,"host":5}, {"owner":6,"host":9}, {"owner":11,"host":12}, {"owner":15,"host":13}, {"owner":10,"host":13}, {"owner":8,"host":10}, {"owner":12,"host":10}, {"owner":2,"host":7}]
+  }
+]
